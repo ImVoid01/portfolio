@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moses Oni, data analyst</title>
+<meta name="claude:search" content="Portfolio website for Moses Oni, a data analyst in Irving, Texas. Black and red poster style with an interactive 24-hour clock chart of bike rides, project case studies, experience, tools and contact details.">
+<meta name="description" content="Moses Oni is a data analyst in Irving, Texas, working in SQL, Python, Tableau and Excel. See his bike-share case study, apps and experience.">
+<meta property="og:title" content="Moses Oni, data analyst">
+<meta property="og:description" content="SQL, Python, Tableau and Excel. Case studies, apps and experience.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://imvoid01.github.io/portfolio/">
+<meta property="og:image" content="https://imvoid01.github.io/portfolio/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080606">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23080606'/><circle cx='16' cy='16' r='10' fill='%23d8141c'/></svg>">
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<div class="hero">
+  <header class="wrap top">
+    <a class="me" href="#top">Moses Oni</a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main class="wrap stage" id="top">
+    <h1><span>Moses</span> <span>Oni</span></h1>
+    <div class="intro">
+      <h2>Data analyst in Irving, Texas</h2>
+      <p>I find the patterns people miss in messy data, then turn them into something a team can act on. I also build apps.</p>
+      <p class="acts"><a class="btn" href="#work">See my work</a><a class="btn line" href="#contact">Contact me</a></p>
+    </div>
+    <div class="dial">
+      <svg id="clock" viewBox="0 0 600 600" role="img" aria-label="Clock chart of bike rides by hour. Annual members peak at 8 am and 5 pm. Casual riders climb all day to a single peak at 5 pm."></svg>
+    </div>
+    <div class="read">
+      <h2>A day of bike rides</h2>
+      <p>Each spoke is one hour, from my study of 5.7 million Chicago bike-share trips. Move around the clock to see how the city rides.</p>
+      <p class="key"><span class="m">Annual members</span><span class="c">Casual riders</span></p>
+      <label for="hour">Hour of the day</label>
+      <input id="hour" type="range" min="0" max="23" value="17">
+    </div>
+  </main>
+</div>
+
+<section id="work" class="wrap">
+  <h2 class="big">Selected work</h2>
+
+  <article class="panel case">
+    <div class="tell">
+      <h3>Cyclistic bike-share study</h3>
+      <p class="ask">How do casual riders and annual members use the same bikes differently?</p>
+      <p>I merged and cleaned 12 months of 2023 trip data in Python, 5,718,608 rides in all, then looked for behavior the marketing team could use to turn casual riders into members.</p>
+      <div class="avg">
+        <div><b>28.3 min</b><span>Average casual ride</span></div>
+        <div><b>12.5 min</b><span>Average member ride</span></div>
+      </div>
+      <h4>What I recommended</h4>
+      <ul>
+        <li>A weekend pass that works as a trial membership</li>
+        <li>Electric bike perks for new members</li>
+        <li>Commuter offers for casual riders who already ride on weekdays</li>
+      </ul>
+      <a class="btn" href="https://github.com/ImVoid01/Cyclistic-Case-Study">View the study on GitHub</a>
+    </div>
+    <figure>
+      <figcaption><strong>Members ride to work. Casual riders wait for Saturday.</strong><span>Rides by day of the week, in thousands</span></figcaption>
+      <div id="week" class="week"></div>
+      <p class="key"><span class="m">Annual members</span><span class="c">Casual riders</span></p>
+    </figure>
+    <ol class="steps">
+      <li><b>Ask</b>Set the business question</li>
+      <li><b>Prepare</b>Collect 12 monthly files</li>
+      <li><b>Process</b>Clean and merge in pandas</li>
+      <li><b>Analyze</b>Compare time, day and length</li>
+      <li><b>Share</b>Chart it for non-analysts</li>
+      <li><b>Act</b>Make three recommendations</li>
+    </ol>
+  </article>
+
+  <article class="panel quest">
+    <div class="tell">
+      <h3>Library Quest</h3>
+      <p>A training game for new library staff. Players sort carts, shelve books and hunt for misplaced ones using realistic spine labels. Every mistake comes with a plain-English explanation.</p>
+      <p>It works offline and on phones, with automated tests for the shelving rules.</p>
+      <ul class="tags"><li>TypeScript</li><li>React</li><li>Vite</li><li>Playwright</li></ul>
+    </div>
+    <div class="shots">
+      <img src="assets/library-quest-shelve.webp" width="1680" height="1050" alt="Shelve It: a wooden shelf of books with gaps to place the next book in">
+      <img src="assets/library-quest-detective.webp" width="1680" height="1050" loading="lazy" alt="Shelf Detective: a shelf where one book is out of place">
+      <img src="assets/library-quest-sort.webp" width="1680" height="1050" loading="lazy" alt="Sort the Cart: a cart of returned books to put in order">
+    </div>
+  </article>
+
+  <div class="trio">
+    <article class="panel">
+      <div class="pic icons" id="icons" aria-hidden="true"></div>
+      <h3>Aurum</h3>
+      <p>Ten Android icon packs with 15,000 icons each, made on my own automated pipeline and headed for Google Play.</p>
+      <a class="more" href="https://imvoid01.github.io/">Visit Void Studio</a>
+    </article>
+    <article class="panel">
+      <div class="pic reader" aria-hidden="true"><p>Open almost any file. <mark>Recita reads it aloud and keeps your place.</mark> Tap a sentence to start from there.</p></div>
+      <h3>Recita</h3>
+      <p>An Android app that reads PDFs, EPUBs and Word files aloud, with voices that run on the phone. Now in testing.</p>
+      <ul class="tags"><li>Kotlin</li><li>Android</li></ul>
+    </article>
+    <article class="panel">
+      <div class="pic board" aria-hidden="true"><div style="--k:#ffb28a"><b>Streaming</b><i></i><i></i><i></i></div><div style="--k:#bca4ff"><b>Games</b><i></i><i></i><i></i><i></i></div><div style="--k:#80dfce"><b>Websites</b><i></i><i></i></div><div style="--k:#b6c3d9"><b>Other</b><i></i><i></i><i></i></div></div>
+      <h3>DeskBloom</h3>
+      <p>A free Windows launcher that sorts a cluttered desktop into color-coded groups by rules you can edit.</p>
+      <ul class="tags"><li>C#</li><li>WPF</li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="experience" class="wrap">
+  <h2 class="big">Experience</h2>
+  <div class="cv panel">
+    <ol class="jobs">
+      <li><span>2023 to present</span><div><h3>IBAKM</h3><p>Cohort analysis, payment trends and user drop-off tracking for a national certification body.</p></div></li>
+      <li><span>2022 to 2023</span><div><h3>Fidson Healthcare</h3><p>IT asset tracking and security audits that improved compliance and access control.</p></div></li>
+      <li><span>2020 to 2021</span><div><h3>Nibi LLC</h3><p>SEO, competitive analysis and product strategy for a U.S. event app startup.</p></div></li>
+    </ol>
+    <div class="side">
+      <h3>Education</h3>
+      <p><strong>BSc Computer Science</strong>Regent University College of Science and Technology, Ghana</p>
+      <p><strong>Google Data Analytics Professional Certificate</strong>Data cleaning, visualization, SQL and Tableau</p>
+    </div>
+    <div class="side tools">
+      <h3>Tools</h3>
+      <dl>
+        <dt>Query and code</dt><dd>SQL, Python, pandas, Git</dd>
+        <dt>Visualize</dt><dd>Tableau, Power BI, Excel, seaborn</dd>
+        <dt>Also useful</dt><dd>IT asset audits, SEO and market research</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Got messy data? Send it over.</h2>
+    <div class="ways">
+      <p class="mail"><a href="mailto:oni.moses01@gmail.com">oni.moses01@gmail.com</a><button id="copy" type="button">Copy email</button></p>
+      <p><a href="https://www.linkedin.com/in/oni-moses-o/">LinkedIn</a><a href="https://github.com/ImVoid01">GitHub</a><span>Irving, Texas</span></p>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
